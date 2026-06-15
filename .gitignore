@@ -1,0 +1,10 @@
+.gradle/
+build/
+*.class
+*.jar
+.idea/
+*.iml
+.DS_Store
+# include VSCode project settings (overrides global gitignore)
+!.vscode/
+!.vscode/settings.json

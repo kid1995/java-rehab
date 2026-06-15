@@ -1,0 +1,6 @@
+{
+    "java.compile.nullAnalysis.mode": "automatic",
+    "java.jdt.ls.java.home": "/Users/thekietdang/.sdkman/candidates/java/current",
+    "gradle.java.home": "/Users/thekietdang/.sdkman/candidates/java/current",
+    "java.configuration.updateBuildConfiguration": "automatic"
+}
